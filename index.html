@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chennai Super Kings</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>🦁 CSK</h2>
+        <ul>
+            <li><a href="#" onclick="showSection('home')">Home</a></li>
+            <li><a href="#" onclick="showSection('team')">Team</a></li>
+            <li><a href="#" onclick="showSection('schedule')">Schedule</a></li>
+            <li><a href="#" onclick="showSection('stats')">Stats</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="#" onclick="showSection('fan')">Fan Zone</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="section hero">
+        <div class="overlay">
+            <h1>Welcome to Chennai Super Kings</h1>
+            <p class="tagline">Whistle Podu! 💛</p>
+            <button onclick="whistle()">Cheer Now</button>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="section">
+        <h2>💛 Team Players 💛</h2>
+
+        <div class="players">
+            <div class="player-card"><img src="dhoni.jpg"><h3>MS Dhoni</h3><p>Wicket Keeper</p></div>
+            <div class="player-card"><img src="rutu.jpg"><h3>Ruturaj Gaikwad</h3><p>Batsman(C)</p></div>
+            <div class="player-card"><img src="shivam.jpg"><h3>Shivam Dube</h3><p>All Rounder</p></div>
+            <div class="player-card"><img src="jaddu.jpg"><h3>Ravindra Jadeja</h3><p>All Rounder</p></div>
+            <div class="player-card"><img src="chahar.jpg"><h3>Deepak Chahar</h3><p>Bowler</p></div>
+            <div class="player-card"><img src="bravo.jpg"><h3>Dwayne Bravo</h3><p>All Rounder</p></div>
+            <div class="player-card"><img src="watson.jpg"><h3>Shane Watson</h3><p>All Rounder</p></div>
+            <div class="player-card"><img src="raina.jpg"><h3>Suresh Raina</h3><p>Batsman</p></div>
+            <div class="player-card"><img src="raydu.jpg"><h3>Ambati Rayudu</h3><p>Batsman</p></div>
+            <div class="player-card"><img src="faf.jpg"><h3>Faf du Plessis</h3><p>Batsman</p></div>
+            <div class="player-card"><img src="tahir.jpg"><h3>Imran Tahir</h3><p>Bowler</p></div>
+            <div class="player-card"><img src="mp.jpg"><h3>Matheesha Pathirana</h3><p>Bowler</p></div>
+            <div class="player-card"><img src="gopal.jpg"><h3>Shreyas Gopal</h3><p>Bowler</p></div>
+            <div class="player-card"><img src="anshul.jpg"><h3>Anshul Kamboj</h3><p>Bowler</p></div>
+            <div class="player-card"><img src="noor.jpg"><h3>Noor Ahmad</h3><p>Bowler</p></div>
+            <div class="player-card"><img src="brewis.jpg"><h3>Dewald Brevis</h3><p>Batsman</p></div>
+            <div class="player-card"><img src="ayush.jpg"><h3>Ayush Mhatre</h3><p>All Rounder</p></div>
+            <div class="player-card"><img src="thakur.jpg"><h3>Shardul Thakur</h3><p>All Rounder</p></div>
+            <div class="player-card"><img src="urvil.jpg"><h3>Urvil Patel</h3><p>All Rounder</p></div>
+            <div class="player-card"><img src="robbin.jpg"><h3>Robbin Uthappa</h3><p>Batsman</p></div>
+
+        </div>
+    </section>
+
+    <!-- Schedule -->
+    <main>
+        <section id="schedule" class="section">
+            <h2>Upcoming Matches</h2>
+            <div class="ground-image">
+            </div>
+            <table>
+                <tr>
+                    <th>Opponent</th>
+                    <th>Date</th>
+                    <th>Venue</th>
+                    <th>Time</th>
+
+
+                </tr>
+                <tr><td><img src="mi.jpg" class="team-logo">MI</td><td>25 March</td><td>Chennai</td><td>8 PM</td></tr>
+                <tr><td><img src="pk.jpg" class="team-logo">PK</td><td>30 March</td><td>Punjab</td><td>8 PM</td></tr>
+                <tr><td><img src="kkr.jpg" class="team-logo">KKR</td><td>2 May</td><td>Chennai</td><td>4 PM</td></tr>
+                <tr><td><img src="mi.jpg" class="team-logo">MI</td><td>5 May</td><td>Mumbai</td><td>4 PM</td></tr>
+                <tr><td><img src="gt.jpg" class="team-logo">GT</td><td>10 May</td><td>Gujarat</td><td>8 PM</td></tr>
+                <tr><td><img src="kkr.jpg" class="team-logo">KKR</td><td>12 May</td><td>Chennai</td><td>8 PM</td></tr>
+                <tr><td><img src="lsg.jpg" class="team-logo">LSG</td><td>15 May</td><td>Lucknow</td><td>8 PM</td></tr>
+                <tr><td><img src="gt.jpg" class="team-logo">GT</td><td>18 May</td><td>Chennai</td><td>4 PM</td></tr>
+            </table>
+        </section>
+    </main>
+
+    <!-- Stats -->
+    <main>
+        <section id="stats" class="section">
+    <h2>Team Statistics</h2>
+    <div class="csk_bg_image">
+    <div class="stats-box">
+        <p>🏆 IPL Titles: 5</p>
+        <p>💛 Total Wins: 130+</p>
+        <p>🔥 Win Rate: 60%</p>
+    </div>
+
+    <h2 style="margin-top: 40px;">Player Records</h2>
+    <p>Click a player to see their legendary stats:</p>
+    <div class="stats-nav">
+        <button onclick="showPlayerStat('Dhoni')">MS Dhoni</button>
+        <button onclick="showPlayerStat('Raina')">Suresh Raina</button>
+        <button onclick="showPlayerStat('Jadeja')">Ravindra Jadeja</button>
+        <button onclick="showPlayerStat('Dube')">Shivam Dube</button>
+        <button onclick="showPlayerStat('Chahar')">Deepak Chahar</button>
+        <button onclick="showPlayerStat('Bravo')">Dwayne Bravo</button>
+        <button onclick="showPlayerStat('Watson')">Shane Watson</button>
+        <button onclick="showPlayerStat('Ruturaj')">Ruturaj Gaikwad</button>
+        <button onclick="showPlayerStat('Rayudu')">Ambati Rayudu</button>
+        <button onclick="showPlayerStat('Faf')">Faf Du Plesis</button>
+        <button onclick="showPlayerStat('Tahir')">Imran Tahir</button>
+        <button onclick="showPlayerStat('Pathirana')">Matheesha Pathirana</button>
+        <button onclick="showPlayerStat('Gopal')">Shreyas Gopal</button>
+        <button onclick="showPlayerStat('Anshul')">Anshul Kamboj</button>
+        <button onclick="showPlayerStat('Noor')">Noor Ahmad</button>
+        <button onclick="showPlayerStat('Brewis')">Dewald Brewis</button>
+        <button onclick="showPlayerStat('Ayush')">Ayush Mhatre</button>
+        <button onclick="showPlayerStat('Thakur')">Shardul Thakur</button>
+        <button onclick="showPlayerStat('Urvil')">Urvil Patel</button>
+        <button onclick="showPlayerStat('Robby')">Robbin Uthappa</button>
+
+        
+
+    </div>
+
+    <div id="stat-display" class="stat-display-card">
+        <h3>Select a player</h3>
+        <p>Stats will appear here.</p>
+    </div>
+</section>
+    </main>
+    
+
+   
+
+ 
+
+    <!-- Fan Zone -->
+    <section id="fan" class="section">
+    <h2>🔥 Fan Poll 🔥</h2>
+    <p>Who is your favorite player?</p>
+
+    <div class="poll-container">
+
+        <div class="poll-card" onclick="vote('Dhoni', this)">
+            <img src="dhoni.jpg">
+            <h3>MS Dhoni</h3>
+        </div>
+
+        <div class="poll-card" onclick="vote('Ruturaj', this)">
+            <img src="rutu.jpg">
+            <h3>Ruturaj Gaikwad</h3>
+        </div>
+
+        <div class="poll-card" onclick="vote('Jadeja', this)">
+            <img src="jaddu.jpg">
+            <h3>Ravindra Jadeja</h3>
+        </div>
+        <div class="poll-card" onclick="vote('Dube', this)">
+            <img src="shivam.jpg">
+            <h3>Shivam Dube</h3>
+        </div>
+        <div class="poll-card" onclick="vote('Chahar', this)">
+            <img src="chahar.jpg">
+            <h3>Deepak Chahar</h3>
+        </div>
+        <div class="poll-card" onclick="vote('Bravo', this)">
+            <img src="bravo.jpg">
+            <h3>Dwayne Bravo</h3>
+        </div>
+        <div class="poll-card" onclick="vote('Watson', this)">
+            <img src="watson.jpg">
+            <h3>Shane Watson</h3>
+        </div>
+        <div class="poll-card" onclick="vote('Raina', this)">
+            <img src="raina.jpg">
+            <h3>Suresh Raina</h3>
+        </div>
+        <div class="poll-card" onclick="vote('Rayudu', this)">
+            <img src="raydu.jpg">
+            <h3>Ambati Rayudu</h3>
+        </div>
+        <div class="poll-card" onclick="vote('Faf', this)">
+            <img src="faf.jpg">
+            <h3>Faf Du Plessis</h3>
+        </div>
+        <div class="poll-card" onclick="vote('Tahir', this)">
+            <img src="tahir.jpg">
+            <h3>Imran Tahir</h3>
+        </div>
+        <div class="poll-card" onclick="vote('Pathirana', this)">
+            <img src="mp.jpg">
+            <h3>Matheesha Pathirana</h3>
+        </div>
+        <div class="poll-card" onclick="vote('Gopal', this)">
+            <img src="gopal.jpg">
+            <h3>Shreyas Gopal</h3>
+        </div>
+        <div class="poll-card" onclick="vote('Anshul', this)">
+            <img src="anshul.jpg">
+            <h3>Anshul Kamboj</h3>
+        </div>
+        <div class="poll-card" onclick="vote('Noor', this)">
+            <img src="noor.jpg">
+            <h3>Noor Ahmad</h3>
+        </div>
+        <div class="poll-card" onclick="vote('Brewis', this)">
+            <img src="brewis.jpg">
+            <h3>Dewald Brewis</h3>
+        </div>
+        <div class="poll-card" onclick="vote('Ayush', this)">
+            <img src="ayush.jpg">
+            <h3>Ayush Mhatre</h3>
+        </div>
+        <div class="poll-card" onclick="vote('Thakur', this)">
+            <img src="thakur.jpg">
+            <h3>Shardul Thakur</h3>
+        </div>
+        <div class="poll-card" onclick="vote('Urvil', this)">
+            <img src="urvil.jpg">
+            <h3>Urvil Patel</h3>
+        </div>
+        <div class="poll-card" onclick="vote('Robby', this)">
+            <img src="robbin.jpg">
+            <h3>Robbin Uthappa</h3>
+        </div>
+
+
+    </div>
+
+    <p id="result"></p>
+</section>
+
+    <footer>
+        <p>© 2026 CSK Fan Website | Whistle Podu 💛</p>
+    </footer>
+
+</body>
+</html>                 
